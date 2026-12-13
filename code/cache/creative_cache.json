@@ -1,0 +1,1607 @@
+{
+  "ad_101": {
+    "ad_id": "ad_101",
+    "campaign_id": "campaign_22",
+    "brand": "CHAGEE",
+    "ad_source": "campaign",
+    "ad_copy": "Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+    "cta": null,
+    "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+    "status": "inspected_image",
+    "file_sig": "0cd18518c5b3d5b5",
+    "analysis": {
+      "visual_summary": "An advertisement for CHAGEE featuring two variations of a tea'ramisu Matcha Latte. One cup shows the Matcha tea base and tiramisu base layered, while the second cup includes a silky cap on top.",
+      "ocr_text": [
+        "CHAGEE",
+        "tea'ramisu Matcha Latte",
+        "(earthy, creamy, smooth)",
+        "tiramisu base",
+        "Matcha tea base",
+        "silky cap",
+        "tea'ramisu Matcha Latte with Cap",
+        "(layered, creamy, indulgent)"
+      ],
+      "offer_or_price_callouts": [],
+      "cta_visibility": "None",
+      "key_elements": [
+        "CHAGEE logo",
+        "Matcha latte cup with matcha tea base and tiramisu base",
+        "Matcha latte cup with silky cap"
+      ]
+    }
+  },
+  "ad_102": {
+    "ad_id": "ad_102",
+    "campaign_id": "campaign_22",
+    "brand": "CHAGEE",
+    "ad_source": "campaign",
+    "ad_copy": "Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+    "cta": null,
+    "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+    "status": "inspected_image",
+    "file_sig": "fd8a28abba758f6a",
+    "analysis": {
+      "visual_summary": "A promotional advertisement for CHAGEE featuring the 'tearamisu Da Hong Pao Milk tea with Cap'. The image displays two Polaroid-style photos: one showing the milk tea cup with a cocoa dusting cap and labeled 'tiramisu Base', and another showing the 'Da Hong Pao tea' liquid texture. Handwritten-style callouts highlight 'layered, creamy, indulgent' and 'silky cap & cocoa dusting'.",
+      "ocr_text": [
+        "CHAGEE",
+        "layered,",
+        "creamy,",
+        "indulgent",
+        "silky cap &",
+        "cocoa dusting",
+        "CHAGEE",
+        "tiramisu Base",
+        "Da Hong Pao tea",
+        "tearamisu Da Hong Pao",
+        "Milk tea with Cap"
+      ],
+      "offer_or_price_callouts": [],
+      "cta_visibility": "none",
+      "key_elements": [
+        "CHAGEE logo",
+        "milk tea cup",
+        "tiramisu Base",
+        "Da Hong Pao tea texture photo",
+        "polaroid frames"
+      ]
+    }
+  },
+  "ad_13": {
+    "ad_id": "ad_13",
+    "campaign_id": "campaign_03",
+    "brand": "Starbucks",
+    "ad_source": "campaign",
+    "ad_copy": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+    "cta": "Install Now",
+    "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "status": "inspected_video",
+    "file_sig": "b110c1503c138aff",
+    "duration_sec": 10.0,
+    "timestamps_inspected": [
+      "00:00",
+      "00:01",
+      "00:02",
+      "00:02",
+      "00:02",
+      "00:03",
+      "00:03",
+      "00:03",
+      "00:04",
+      "00:04"
+    ],
+    "analysis": {
+      "opening_hook": "Coffee break? We've got you.",
+      "cta_appearance": "00:03",
+      "timestamped_scenes": [
+        {
+          "timestamp": "00:00",
+          "visual_description": "A woman holding up a iced green Starbucks drink with a smile.",
+          "on_screen_text": "STARBUCKS REWARDS"
+        },
+        {
+          "timestamp": "00:01",
+          "visual_description": "The woman holding the iced green drink, looking happy.",
+          "on_screen_text": "Coffee break? We've got you."
+        },
+        {
+          "timestamp": "00:02",
+          "visual_description": "Transition to a person holding a smartphone and keys outdoors.",
+          "on_screen_text": "STARBUCKS REWARDS"
+        },
+        {
+          "timestamp": "00:03",
+          "visual_description": "Close-up of hands holding a smartphone with keys dangling.",
+          "on_screen_text": "Order ahead in the app"
+        },
+        {
+          "timestamp": "00:04",
+          "visual_description": "Continued view of the person using their smartphone outdoors.",
+          "on_screen_text": "Order ahead in the app"
+        }
+      ],
+      "key_elements": [
+        "Starbucks Rewards branding",
+        "Iced green drink",
+        "Smartphone with mobile app ordering concept",
+        "Outdoor lifestyle setting"
+      ]
+    }
+  },
+  "ad_50": {
+    "ad_id": "ad_50",
+    "campaign_id": "campaign_11",
+    "brand": "Barnes & Noble",
+    "ad_source": "campaign",
+    "ad_copy": "Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.",
+    "cta": "Shop now",
+    "media_path": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+    "status": "inspected_video",
+    "file_sig": "5e30871efab18794",
+    "duration_sec": 15.02,
+    "timestamps_inspected": [
+      "00:00",
+      "00:01",
+      "00:01",
+      "00:02",
+      "00:03",
+      "00:05"
+    ],
+    "analysis": {
+      "opening_hook": "A vibrant brand showcase featuring the full Calico Critters figurine family set in front of the Cozy Cottage playset.",
+      "cta_appearance": "Available via overlay button 'Shop now' throughout the ad playback.",
+      "timestamped_scenes": [
+        {
+          "timestamp": "00:00",
+          "visual_description": "The Calico Critters logo appears over a scenic display of figurine characters standing in front of the Cozy Cottage playset in a grassy yard.",
+          "on_screen_text": "Calico Critters"
+        },
+        {
+          "timestamp": "00:01",
+          "visual_description": "Full view of the Cozy Cottage house surrounded by animal figurine characters.",
+          "on_screen_text": "Calico Critters"
+        },
+        {
+          "timestamp": "00:02",
+          "visual_description": "Two children, a girl and a boy, react with excitement sitting in front of the Cozy Cottage playset on a white desk.",
+          "on_screen_text": ""
+        },
+        {
+          "timestamp": "00:03",
+          "visual_description": "The boy opens the front door of the Cozy Cottage playset, revealing a rabbit figurine inside.",
+          "on_screen_text": "※Actual product may differ in design and specifications"
+        },
+        {
+          "timestamp": "00:05",
+          "visual_description": "The girl smiles while looking at the rabbit figurine standing on the balcony of the Cozy Cottage playset.",
+          "on_screen_text": "※Actual product may differ in design and specifications"
+        }
+      ],
+      "key_elements": [
+        "Calico Critters Cozy Cottage Playset",
+        "Bunny & Animal Figurine Characters",
+        "Kids playing with toy house",
+        "Calico Critters Logo"
+      ]
+    }
+  },
+  "ad_14": {
+    "ad_id": "ad_14",
+    "campaign_id": "campaign_03",
+    "brand": "Starbucks",
+    "ad_source": "campaign",
+    "ad_copy": "Order ahead in the Starbucks app, pay the way you prefer, and earn Starbucks Rewards on eligible orders.",
+    "cta": "Install Now",
+    "media_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+    "status": "inspected_video",
+    "file_sig": "a42766880ea1f076",
+    "duration_sec": 10.0,
+    "timestamps_inspected": [
+      "00:00",
+      "00:02",
+      "00:03",
+      "00:03",
+      "00:05",
+      "00:06"
+    ],
+    "analysis": {
+      "opening_hook": "A smartphone showcasing the Starbucks app's order review screen featuring seasonal iced coffee beverages.",
+      "cta_appearance": "00:00 (App store 'Install Now' CTA active throughout playback)",
+      "timestamped_scenes": [
+        {
+          "timestamp": "00:00",
+          "visual_description": "Smartphone screen displays the Starbucks mobile ordering checkout review with items like Iced Gingerbread Chai Latte.",
+          "on_screen_text": "STARBUCKS REWARDS"
+        },
+        {
+          "timestamp": "00:02",
+          "visual_description": "Headline text animates in above the smartphone frame against a beige background with gold star embellishments.",
+          "on_screen_text": "Order in the app & pay your way"
+        },
+        {
+          "timestamp": "00:03",
+          "visual_description": "Smooth motion transition blurring out the mobile UI to reveal festive Starbucks drinks below.",
+          "on_screen_text": "Order in the app & pay your way"
+        },
+        {
+          "timestamp": "00:05",
+          "visual_description": "Three seasonal Starbucks drinks are presented side-by-side with updated headline copy about payment options.",
+          "on_screen_text": "Pay with cash, card or the app"
+        },
+        {
+          "timestamp": "00:06",
+          "visual_description": "Close-up hero shot of the Starbucks festive beverage lineup resting on a reflective surface.",
+          "on_screen_text": "Pay with cash, card or the app"
+        }
+      ],
+      "key_elements": [
+        "Starbucks Rewards branding and logo",
+        "Mobile app ordering UI demo",
+        "Headline messaging emphasizing convenience and flexible payment",
+        "Appetizing seasonal drink hero shot"
+      ]
+    }
+  },
+  "ad_51": {
+    "ad_id": "ad_51",
+    "campaign_id": "campaign_11",
+    "brand": "Barnes & Noble",
+    "ad_source": "campaign",
+    "ad_copy": "Set the scene for a new story with the Calico Critters Country Home playset. See what comes in the set at Barnes & Noble.",
+    "cta": "Shop Now",
+    "media_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+    "status": "inspected_video",
+    "file_sig": "7ca4527565fa1747",
+    "duration_sec": 30.0,
+    "timestamps_inspected": [
+      "00:00",
+      "00:02",
+      "00:03",
+      "00:03",
+      "00:04",
+      "00:05"
+    ],
+    "analysis": {
+      "opening_hook": "A festive red holiday frame displaying the Calico Critters logo with a blurred preview of the playset.",
+      "cta_appearance": "Shop Now button available on ad frame overlay throughout playback.",
+      "timestamped_scenes": [
+        {
+          "timestamp": "00:00",
+          "visual_description": "Calico Critters logo presented at the top against a festive red background with falling snowflakes, with a blurred view of the dollhouse below.",
+          "on_screen_text": "Calico Critters"
+        },
+        {
+          "timestamp": "00:02",
+          "visual_description": "The closed exterior of the Calico Critters dollhouse comes into focus.",
+          "on_screen_text": "Calico Critters"
+        },
+        {
+          "timestamp": "00:03",
+          "visual_description": "A young girl starts opening the hinged sides of the dollhouse playset.",
+          "on_screen_text": "Calico Critters"
+        },
+        {
+          "timestamp": "00:04",
+          "visual_description": "The dollhouse opens up fully to reveal multiple detailed interior rooms furnished with miniature items and animal figures.",
+          "on_screen_text": "Calico Critters"
+        },
+        {
+          "timestamp": "00:05",
+          "visual_description": "A full view of the interior set displaying figures in the bathroom, bedroom, laundry, and living room.",
+          "on_screen_text": "Calico Critters"
+        }
+      ],
+      "key_elements": [
+        "Calico Critters logo banner",
+        "Festive holiday snowflake theme frame",
+        "Interactive dollhouse opening movement",
+        "Detailed interior room play scenes with miniature animal figurines"
+      ]
+    }
+  },
+  "ad_52": {
+    "ad_id": "ad_52",
+    "campaign_id": "campaign_11",
+    "brand": "Barnes & Noble",
+    "ad_source": "campaign",
+    "ad_copy": "Discover the Calico Critters Red Roof Cozy Cottage—your new home-sweet-home in Calico Village! 🏡✨",
+    "cta": "Shop now",
+    "media_path": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+    "status": "inspected_video",
+    "file_sig": "5e30871efab18794",
+    "duration_sec": 15.02,
+    "timestamps_inspected": [
+      "00:00",
+      "00:01",
+      "00:01",
+      "00:02",
+      "00:03",
+      "00:05"
+    ],
+    "analysis": {
+      "opening_hook": "Display of the iconic Calico Critters brand logo alongside an idyllic scene featuring the full village figurine lineup and the Red Roof Cozy Cottage.",
+      "cta_appearance": "The call-to-action 'Shop now' is available as a prompt button on the screen throughout the advertisement playback.",
+      "timestamped_scenes": [
+        {
+          "timestamp": "00:00",
+          "visual_description": "Prominent Calico Critters logo title card displayed over a village setting featuring the Red Roof Cozy Cottage and character figurines.",
+          "on_screen_text": "Calico Critters"
+        },
+        {
+          "timestamp": "00:01",
+          "visual_description": "Close setup showing the complete set of Calico Critters animal figurines positioned in front of the cottage.",
+          "on_screen_text": "Calico Critters"
+        },
+        {
+          "timestamp": "00:02",
+          "visual_description": "Transition to a real-life play scene where a young girl and boy react with excitement to the toy house set on a white table.",
+          "on_screen_text": ""
+        },
+        {
+          "timestamp": "00:03",
+          "visual_description": "Close-up of the boy opening the cottage front door to reveal a bunny figurine inside.",
+          "on_screen_text": "※Actual product may differ in design and specifications"
+        },
+        {
+          "timestamp": "00:05",
+          "visual_description": "The young girl smiles warmly while admiring the bunny figurine placed on the second-story balcony of the cottage.",
+          "on_screen_text": "※Actual product may differ in design and specifications"
+        }
+      ],
+      "key_elements": [
+        "Calico Critters branding",
+        "Red Roof Cozy Cottage playset demonstration",
+        "Interactive play between young kids",
+        "Close-ups showing door functionality and balcony placement",
+        "Detailed animal figurines showcase"
+      ]
+    }
+  },
+  "ad_15": {
+    "ad_id": "ad_15",
+    "campaign_id": "campaign_03",
+    "brand": "Starbucks",
+    "ad_source": "campaign",
+    "ad_copy": "Need a coffee break? We've got you. Order in the app and pick the time that works for you.",
+    "cta": "Install Now",
+    "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "status": "inspected_video",
+    "file_sig": "b110c1503c138aff",
+    "duration_sec": 10.0,
+    "timestamps_inspected": [
+      "00:00",
+      "00:01",
+      "00:02",
+      "00:02",
+      "00:03",
+      "00:04"
+    ],
+    "analysis": {
+      "opening_hook": "A smiling barista hand-delivering a refreshing iced matcha green tea beverage to set an inviting tone.",
+      "cta_appearance": "Implicit CTA in text overlay 'Order ahead in the app' starting at 00:03.",
+      "timestamped_scenes": [
+        {
+          "timestamp": "00:00",
+          "visual_description": "A smiling barista hands a cold green tea iced beverage through the drive-thru window.",
+          "on_screen_text": "STARBUCKS REWARDS"
+        },
+        {
+          "timestamp": "00:01",
+          "visual_description": "Close-up of the barista handing over the beverage with overlay text prompting a coffee break.",
+          "on_screen_text": "Coffee break? We've got you."
+        },
+        {
+          "timestamp": "00:02",
+          "visual_description": "Transition to a customer holding car keys and a smartphone outdoors.",
+          "on_screen_text": "STARBUCKS REWARDS"
+        },
+        {
+          "timestamp": "00:03",
+          "visual_description": "Close-up of the customer holding her mobile phone and keys, emphasizing convenient mobile ordering.",
+          "on_screen_text": "Order ahead in the app"
+        },
+        {
+          "timestamp": "00:04",
+          "visual_description": "Continued close-up shot of the customer ready to pick up her Starbucks order.",
+          "on_screen_text": "Order ahead in the app"
+        }
+      ],
+      "key_elements": [
+        "Starbucks Rewards branding",
+        "Handing off cold iced beverage",
+        "Mobile app order ahead messaging",
+        "Convenience for drivers / on-the-go lifestyle"
+      ]
+    }
+  },
+  "ad_175": {
+    "ad_id": "ad_175",
+    "campaign_id": "campaign_22",
+    "brand": "CHAGEE",
+    "ad_source": "campaign",
+    "ad_copy": "Picking up one tiramisu tea? Check which drinks your shop has available.\nWhich tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+    "cta": null,
+    "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+    "status": "inspected_image",
+    "file_sig": "fd8a28abba758f6a",
+    "analysis": {
+      "visual_summary": "A promotional graphic for CHAGEE featuring the 'tea'ramisu Da Hong Pao Milk tea with Cap'. Set against a textured paper background, the graphic features two polaroid-style photos: a main picture of the milk tea cup with a dark brown cocoa cap, annotated with handwritten text pointing out the 'silky cap & cocoa dusting', 'tiramisu Base', and describing it as 'layered, creamy, indulgent'. Next to it, a smaller polaroid shows a close-up swirl of tea liquid labeled 'Da Hong Pao tea'. The CHAGEE logo is displayed at the top, and the drink title is written in cursive at the bottom.",
+      "ocr_text": [
+        "CHAGEE",
+        "layered, creamy, indulgent",
+        "silky cap & cocoa dusting",
+        "tiramisu Base",
+        "Da Hong Pao tea",
+        "tea'ramisu Da Hong Pao Milk tea with Cap"
+      ],
+      "offer_or_price_callouts": [],
+      "cta_visibility": "None",
+      "key_elements": [
+        "CHAGEE brand logo",
+        "Tiramisu Da Hong Pao milk tea cup",
+        "Cocoa cap dusting layer",
+        "Polaroid frame photos",
+        "Handwritten ingredient annotations",
+        "Da Hong Pao tea close-up image"
+      ]
+    }
+  },
+  "ad_146": {
+    "ad_id": "ad_146",
+    "campaign_id": "campaign_03",
+    "brand": "Starbucks",
+    "ad_source": "campaign",
+    "ad_copy": "Choose a pickup time in the Starbucks app before you leave.\nOn a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+    "cta": "Install Now",
+    "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "status": "inspected_video",
+    "file_sig": "b110c1503c138aff",
+    "duration_sec": 10.0,
+    "timestamps_inspected": [
+      "00:00",
+      "00:02",
+      "00:04",
+      "00:06",
+      "00:08",
+      "00:10"
+    ],
+    "analysis": {
+      "opening_hook": "A smiling customer receiving a green Starbucks iced beverage with the headline asking 'Coffee break? We've got you.'",
+      "cta_appearance": "00:08",
+      "timestamped_scenes": [
+        {
+          "timestamp": "00:00",
+          "visual_description": "A woman with red hair smiles as she receives an iced matcha drink at a Starbucks counter.",
+          "on_screen_text": "STARBUCKS REWARDS"
+        },
+        {
+          "timestamp": "00:02",
+          "visual_description": "The woman holding her green Starbucks drink while smiling.",
+          "on_screen_text": "Coffee break? We've got you."
+        },
+        {
+          "timestamp": "00:04",
+          "visual_description": "Close-up of a person holding a smartphone and car keys outdoors.",
+          "on_screen_text": "Order ahead in the app"
+        },
+        {
+          "timestamp": "00:06",
+          "visual_description": "Overhead coffee swirl background showing the Starbucks app screen interface allowing selection of pickup times.",
+          "on_screen_text": "Pick the time that works for you"
+        },
+        {
+          "timestamp": "00:08",
+          "visual_description": "Close-up coffee swirl background with call to action text.",
+          "on_screen_text": "Download the app and join"
+        },
+        {
+          "timestamp": "00:10",
+          "visual_description": "Final end card with call to action displayed over coffee background.",
+          "on_screen_text": "Download the app and join"
+        }
+      ],
+      "key_elements": [
+        "Starbucks Rewards branding",
+        "Mobile app ordering feature preview",
+        "Pickup time scheduling",
+        "Customer convenience focus",
+        "Clear end-screen CTA"
+      ]
+    }
+  },
+  "ad_53": {
+    "ad_id": "ad_53",
+    "campaign_id": "campaign_11",
+    "brand": "Barnes & Noble",
+    "ad_source": "campaign",
+    "ad_copy": "Welcome to imaginative learning! 🏠 The Red Roof Country Home playset inspires creative storytelling, nurturing social skills & emotional intelligence.",
+    "cta": "Shop Now",
+    "media_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+    "status": "inspected_video",
+    "file_sig": "7ca4527565fa1747",
+    "duration_sec": 30.0,
+    "timestamps_inspected": [
+      "00:00",
+      "00:02",
+      "00:03",
+      "00:03",
+      "00:04",
+      "00:05"
+    ],
+    "analysis": {
+      "opening_hook": "A blurred teaser of the Calico Critters Red Roof Country Home dollhouse under a festive holiday header.",
+      "cta_appearance": "Ad unit CTA 'Shop Now' available throughout the video display.",
+      "timestamped_scenes": [
+        {
+          "timestamp": "00:00",
+          "visual_description": "Red snowflake background with the Calico Critters logo banner above a blurred view of a dollhouse on a tabletop.",
+          "on_screen_text": "Calico Critters®"
+        },
+        {
+          "timestamp": "00:02",
+          "visual_description": "The exterior of the beige and red-roofed dollhouse comes into focus on the table.",
+          "on_screen_text": "Calico Critters®"
+        },
+        {
+          "timestamp": "00:03",
+          "visual_description": "A young girl smiles and begins opening the hinges of the dollhouse to reveal the interior.",
+          "on_screen_text": "Calico Critters®"
+        },
+        {
+          "timestamp": "00:04",
+          "visual_description": "The dollhouse opens up fully, revealing intricate two-story rooms with furniture and animal figurine critters.",
+          "on_screen_text": "Calico Critters®"
+        },
+        {
+          "timestamp": "00:05",
+          "visual_description": "Full view of the open dollhouse displaying fully furnished rooms including bathroom, bedroom, laundry, and living space with critters.",
+          "on_screen_text": "Calico Critters®"
+        }
+      ],
+      "key_elements": [
+        "Calico Critters logo",
+        "Red Roof Country Home playset",
+        "Interactive opening mechanism demonstration",
+        "Detailed room furnishings and animal figures",
+        "Holiday themed red frame design"
+      ]
+    }
+  },
+  "ad_176": {
+    "ad_id": "ad_176",
+    "campaign_id": "campaign_22",
+    "brand": "CHAGEE",
+    "ad_source": "campaign",
+    "ad_copy": "Picking up one tiramisu tea? Check which drinks your shop has available.\nWhich tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+    "cta": "Learn More",
+    "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+    "status": "inspected_image",
+    "file_sig": "fd8a28abba758f6a",
+    "analysis": {
+      "visual_summary": "A promo graphic for CHAGEE featuring polaroid-style photos of a 'tea'ramisu Da Hong Pao Milk Tea with Cap'. Handwritten annotations point out features like 'layered, creamy, indulgent', 'Silky cap & cocoa dusting', 'tiramisu Base', and 'Da Hong Pao tea'. The background has a clean textured parchment look.",
+      "ocr_text": [
+        "CHAGEE",
+        "layered, creamy, indulgent",
+        "Silky cap & cocoa dusting",
+        "Da Hong Pao tea",
+        "tiramisu Base",
+        "tea'ramisu Da Hong Pao Milk Tea with Cap"
+      ],
+      "offer_or_price_callouts": [],
+      "cta_visibility": "Not visible",
+      "key_elements": [
+        "CHAGEE logo",
+        "Polaroid photo of milk tea cup",
+        "Polaroid detail photo of Da Hong Pao tea swirl",
+        "Handwritten arrow annotations",
+        "Title banner 'tea'ramisu Da Hong Pao Milk Tea with Cap'"
+      ]
+    }
+  },
+  "ad_192": {
+    "ad_id": "ad_192",
+    "campaign_id": "campaign_03",
+    "brand": "Starbucks",
+    "ad_source": "campaign",
+    "ad_copy": "Order in the Starbucks app and choose a pickup time at a participating store.",
+    "cta": "Learn More",
+    "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "status": "inspected_video",
+    "file_sig": "b110c1503c138aff",
+    "duration_sec": 10.0,
+    "timestamps_inspected": [
+      "00:00",
+      "00:01",
+      "00:01",
+      "00:01",
+      "00:02",
+      "00:03",
+      "00:03",
+      "00:03",
+      "00:04"
+    ],
+    "analysis": {
+      "opening_hook": "A smiling woman handing an iced green matcha beverage through a drive-thru window.",
+      "cta_appearance": "Learn More button displayed below the video frame throughout the advertisement.",
+      "timestamped_scenes": [
+        {
+          "timestamp": "00:00 - 00:02",
+          "visual_description": "A cheerful woman extends an iced matcha drink toward the camera from inside a drive-thru window area.",
+          "on_screen_text": "Coffee break? We've got you."
+        },
+        {
+          "timestamp": "00:03 - 00:04",
+          "visual_description": "Close-up of a woman outdoors holding a smartphone in one hand and car keys on a keychain in the other.",
+          "on_screen_text": "Order ahead in the app"
+        }
+      ],
+      "key_elements": [
+        "Starbucks Rewards logo and text banner",
+        "App-based mobile ordering promotion",
+        "Refreshment visual featuring green matcha iced drink",
+        "Drive-thru and pick-up convenience narrative"
+      ]
+    }
+  },
+  "ad_193": {
+    "ad_id": "ad_193",
+    "campaign_id": "campaign_03",
+    "brand": "Starbucks",
+    "ad_source": "campaign",
+    "ad_copy": "Order in the Starbucks app and choose a pickup time at a participating store.",
+    "cta": "Install Now",
+    "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "status": "inspected_video",
+    "file_sig": "b110c1503c138aff",
+    "duration_sec": 10.0,
+    "timestamps_inspected": [
+      "00:00",
+      "00:02",
+      "00:03",
+      "00:03",
+      "00:05",
+      "00:07",
+      "00:07",
+      "00:09",
+      "00:10"
+    ],
+    "analysis": {
+      "opening_hook": "A smiling woman holding a Starbucks iced drink, immediately establishing a relatable coffee break scenario.",
+      "cta_appearance": "00:09",
+      "timestamped_scenes": [
+        {
+          "timestamp": "00:00",
+          "visual_description": "A woman smiling and holding out a green Starbucks iced drink towards the camera.",
+          "on_screen_text": "STARBUCKS REWARDS [FUNKY MUSIC]"
+        },
+        {
+          "timestamp": "00:02",
+          "visual_description": "The same woman holding the drink, with text overlay appearing.",
+          "on_screen_text": "STARBUCKS REWARDS [FUNKY MUSIC] Coffee break? We've got you."
+        },
+        {
+          "timestamp": "00:03",
+          "visual_description": "Close-up of a person's hand holding a smartphone and car keys.",
+          "on_screen_text": "STARBUCKS REWARDS [FUNKY MUSIC] Order ahead in the app"
+        },
+        {
+          "timestamp": "00:05",
+          "visual_description": "Close-up of a smartphone screen showing a pickup time selection interface over a coffee background.",
+          "on_screen_text": "STARBUCKS REWARDS [FUNKY MUSIC] Pick the time that works for you Pickup time 3-6 mins or schedule ASAP in 3-6 mins"
+        },
+        {
+          "timestamp": "00:07",
+          "visual_description": "The smartphone interface showing a dropdown menu for selecting specific pickup time slots.",
+          "on_screen_text": "STARBUCKS REWARDS [FUNKY MUSIC] Pick the time that works for you Pickup time 3-6 mins or schedule 11:10-11:15 11:15-11:20"
+        },
+        {
+          "timestamp": "00:09",
+          "visual_description": "Final screen with text over a coffee background.",
+          "on_screen_text": "STARBUCKS REWARDS [FUNKY MUSIC] Download the app and join At participating stores. Restrictions apply. See Starbucks.com/rewards/terms for details."
+        }
+      ],
+      "key_elements": [
+        "Starbucks Rewards branding",
+        "Iced green drink",
+        "Smartphone app interface",
+        "Pickup time scheduling feature",
+        "Funky background music",
+        "Call to action for app download"
+      ]
+    }
+  },
+  "ad_38": {
+    "ad_id": "ad_38",
+    "campaign_id": "campaign_08",
+    "brand": "Apple",
+    "ad_source": "campaign",
+    "ad_copy": "Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.",
+    "cta": "Shop Now",
+    "media_path": "media/apple/iphone-trade-in-1446205074020714.jpg",
+    "status": "inspected_image",
+    "file_sig": "263554a7f6ca0580",
+    "analysis": {
+      "visual_summary": "A high-quality product shot of a white iPhone, showing both the back (with a triple-camera array) and the front (with a screen displaying a white abstract wallpaper).",
+      "ocr_text": [],
+      "offer_or_price_callouts": [],
+      "cta_visibility": "not visible",
+      "key_elements": [
+        "iPhone",
+        "Apple logo",
+        "triple-camera system",
+        "white smartphone"
+      ]
+    }
+  },
+  "ad_39": {
+    "ad_id": "ad_39",
+    "campaign_id": "campaign_08",
+    "brand": "Apple",
+    "ad_source": "campaign",
+    "ad_copy": "Save on a new iPhone 18 Pro by trading in your Android phone.",
+    "cta": "Shop Now",
+    "media_path": "media/apple/android-trade-in-1059952120380116.jpg",
+    "status": "inspected_image",
+    "file_sig": "4a00322a6d6b2620",
+    "analysis": {
+      "visual_summary": "A high-quality product render of a black smartphone, showing both the back panel with a triple-camera array and the front screen with a pill-shaped cutout, set against a plain white background.",
+      "ocr_text": [],
+      "offer_or_price_callouts": [
+        "Save on a new iPhone 18 Pro by trading in your Android phone."
+      ],
+      "cta_visibility": "Not visible in the image",
+      "key_elements": [
+        "iPhone 18 Pro",
+        "Triple-camera system",
+        "Apple logo",
+        "Pill-shaped display cutout",
+        "Black smartphone"
+      ]
+    }
+  },
+  "ad_40": {
+    "ad_id": "ad_40",
+    "campaign_id": "campaign_08",
+    "brand": "Apple",
+    "ad_source": "campaign",
+    "ad_copy": "Save on a new iPhone 18 Pro by trading in your current iPhone.",
+    "cta": "Shop Now",
+    "media_path": "media/apple/iphone-trade-in-1446205074020714.jpg",
+    "status": "inspected_image",
+    "file_sig": "263554a7f6ca0580",
+    "analysis": {
+      "visual_summary": "A high-quality product shot of a white iPhone 18 Pro, showing both the back camera module and the front display with a dynamic island, set against a plain white background.",
+      "ocr_text": [],
+      "offer_or_price_callouts": [],
+      "cta_visibility": "not visible",
+      "key_elements": [
+        "iPhone 18 Pro",
+        "Apple logo",
+        "triple camera system",
+        "dynamic island",
+        "white smartphone"
+      ]
+    }
+  },
+  "ad_139": {
+    "ad_id": "ad_139",
+    "campaign_id": "campaign_30",
+    "brand": "GitHub",
+    "ad_source": "campaign",
+    "ad_copy": "Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.",
+    "cta": "Download",
+    "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+    "status": "inspected_video",
+    "file_sig": "411f8c9fb5f0f497",
+    "duration_sec": 11.97,
+    "timestamps_inspected": [
+      "00:00",
+      "00:01",
+      "00:01",
+      "00:01",
+      "00:02",
+      "00:03"
+    ],
+    "analysis": {
+      "opening_hook": "Put repetitive work on auto-repeat.",
+      "cta_appearance": "00:02",
+      "timestamped_scenes": [
+        {
+          "timestamp": "00:00",
+          "visual_description": "The GitHub Copilot app interface is shown, displaying the 'Automations' dashboard with various options like 'Issue triage', 'Changelog draft', 'Repo audit', and 'Telemetry review'.",
+          "on_screen_text": "GITHUB COPILOT APP"
+        },
+        {
+          "timestamp": "00:01",
+          "visual_description": "The screen displays the 'Automations' dashboard with the headline text appearing above it.",
+          "on_screen_text": "GITHUB COPILOT APP, Put repetitive work on auto-repeat."
+        },
+        {
+          "timestamp": "00:02",
+          "visual_description": "A mouse cursor moves towards the 'New automation' button located in the top right corner of the interface.",
+          "on_screen_text": "GITHUB COPILOT APP, Put repetitive work on auto-repeat., New automation"
+        },
+        {
+          "timestamp": "00:03",
+          "visual_description": "The mouse cursor hovers over the 'New automation' button, highlighting it.",
+          "on_screen_text": "GITHUB COPILOT APP, Put repetitive work on auto-repeat., New automation"
+        }
+      ],
+      "key_elements": [
+        "GitHub Copilot app interface",
+        "Automations dashboard",
+        "New automation button",
+        "Repetitive work automation concept"
+      ]
+    }
+  },
+  "ad_91": {
+    "ad_id": "ad_91",
+    "campaign_id": "campaign_19",
+    "brand": "Meesho",
+    "ad_source": "peer",
+    "ad_copy": "Another reason to try Meesho? 🤩 Get up to 35% off on your first order! Also enjoy 🚚 Free Delivery 💸 Cash-on-delivery ↩️ Easy returns",
+    "cta": "Shop Now",
+    "media_path": "media/meesho/first-order-offer-953573607005202.jpg",
+    "status": "inspected_image",
+    "file_sig": "895f4a6bf81fa05f",
+    "analysis": {
+      "visual_summary": "A studio-shot product image of a traditional Indian girl's outfit (pattu pavadai) consisting of a red short-sleeved blouse with gold embroidery, a cream-colored skirt with a gold and red border, and a matching cream-colored dupatta with a gold border.",
+      "ocr_text": [
+        "s-10022669"
+      ],
+      "offer_or_price_callouts": [
+        "Get up to 35% off on your first order!"
+      ],
+      "cta_visibility": "Shop Now",
+      "key_elements": [
+        "red blouse",
+        "cream skirt",
+        "dupatta",
+        "gold embroidery",
+        "gold border",
+        "traditional Indian clothing"
+      ]
+    }
+  },
+  "ad_16": {
+    "ad_id": "ad_16",
+    "campaign_id": "campaign_03",
+    "brand": "Starbucks",
+    "ad_source": "campaign",
+    "ad_copy": "Order in the app and pay your way: App, cash or card. Whatever you use, you earn Rewards. 🤩",
+    "cta": "Install Now",
+    "media_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+    "status": "inspected_video",
+    "file_sig": "a42766880ea1f076",
+    "duration_sec": 10.0,
+    "timestamps_inspected": [
+      "00:00",
+      "00:02",
+      "00:03",
+      "00:03",
+      "00:05",
+      "00:06"
+    ],
+    "analysis": {
+      "opening_hook": "The video opens with a Starbucks Rewards branded screen showing a mobile app interface for reviewing an order, immediately establishing the convenience of ordering.",
+      "cta_appearance": "00:00",
+      "timestamped_scenes": [
+        {
+          "timestamp": "00:00",
+          "visual_description": "A smartphone screen displays the Starbucks app 'Review order' page with two items in the cart.",
+          "on_screen_text": "STARBUCKS REWARDS, Review order (2), Circle C Ecarpment, In store, 5-8 mins, Iced Gingerbread Chai Latte, Iced Caffé Latte"
+        },
+        {
+          "timestamp": "00:02",
+          "visual_description": "The text 'Order in the app & pay your way' appears above the smartphone screen.",
+          "on_screen_text": "STARBUCKS REWARDS, Order in the app & pay your way, Review order (2)"
+        },
+        {
+          "timestamp": "00:03",
+          "visual_description": "The smartphone screen begins to fade out as the background transitions to images of Starbucks holiday drinks.",
+          "on_screen_text": "STARBUCKS REWARDS, Order in the app & pay your way"
+        },
+        {
+          "timestamp": "00:03",
+          "visual_description": "The smartphone screen is now partially transparent, overlaid by three Starbucks holiday cups.",
+          "on_screen_text": "STARBUCKS REWARDS"
+        },
+        {
+          "timestamp": "00:05",
+          "visual_description": "The smartphone screen is gone, replaced by a clear view of three different Starbucks holiday drinks.",
+          "on_screen_text": "STARBUCKS REWARDS, Pay with cash, card or the app"
+        },
+        {
+          "timestamp": "00:06",
+          "visual_description": "The final shot shows the three holiday drinks with the text 'Pay with cash, card or the app' prominently displayed.",
+          "on_screen_text": "STARBUCKS REWARDS, Pay with cash, card or the app"
+        }
+      ],
+      "key_elements": [
+        "Starbucks Rewards branding",
+        "Mobile app order review interface",
+        "Holiday-themed drink imagery",
+        "Clear value proposition regarding payment methods",
+        "Happy music audio cue"
+      ]
+    }
+  },
+  "ad_05": {
+    "ad_id": "ad_05",
+    "campaign_id": "campaign_01",
+    "brand": "IKEA",
+    "ad_source": "campaign",
+    "ad_copy": "Anchoring furniture keeps homes safer Make your home safer Safer homes start here",
+    "cta": "Learn More",
+    "media_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+    "status": "inspected_image",
+    "file_sig": "a7faed88690b9e62",
+    "analysis": {
+      "visual_summary": "A woman stands beside a white four-drawer dresser that is visibly tipping forward with all drawers open, demonstrating the safety hazard of unanchored furniture in a studio setting.",
+      "ocr_text": [],
+      "offer_or_price_callouts": [],
+      "cta_visibility": "none",
+      "key_elements": [
+        "woman pointing/warning",
+        "tipping white dresser",
+        "open dresser drawers",
+        "stuffed animal",
+        "falling table lamp",
+        "picture frame",
+        "neutral studio background"
+      ]
+    }
+  },
+  "ad_21": {
+    "ad_id": "ad_21",
+    "campaign_id": "campaign_04",
+    "brand": "Cadbury",
+    "ad_source": "campaign",
+    "ad_copy": "What if you could send a free gift, in secret, to someone special? Look out for a poster near you…",
+    "cta": "Learn More",
+    "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+    "status": "inspected_video",
+    "file_sig": "4e2765ca608961f1",
+    "duration_sec": 6.04,
+    "timestamps_inspected": [
+      "00:00",
+      "00:00",
+      "00:00",
+      "00:01",
+      "00:01",
+      "00:01",
+      "00:02",
+      "00:02",
+      "00:03",
+      "00:03"
+    ],
+    "analysis": {
+      "opening_hook": "A purple shutter window for the Cadbury Secret Santa Postal Service rolls open to reveal a friendly postal worker inside a festive sorting office.",
+      "cta_appearance": "00:01",
+      "timestamped_scenes": [
+        {
+          "timestamp": "00:00",
+          "visual_description": "A festive purple postal counter window branded with 'Cadbury Secret Santa Postal Service' framed with warm holiday fairy lights as the blind begins to rise.",
+          "on_screen_text": "Cadbury Secret Santa Postal Service"
+        },
+        {
+          "timestamp": "00:01",
+          "visual_description": "The purple blind rolls completely up, revealing a smiling postal worker in a Cadbury vest and uniform behind the counter inside a festive postal office.",
+          "on_screen_text": "Cadbury Secret Santa Postal Service"
+        },
+        {
+          "timestamp": "00:02",
+          "visual_description": "The postal worker raises and holds up a bright purple rectangular card directly facing the viewer.",
+          "on_screen_text": "Send a free gift secretly"
+        },
+        {
+          "timestamp": "00:03",
+          "visual_description": "The postal worker presents the promotional card in both hands against the cozy backdrop of stacked mail cubbies and a decorated Christmas tree.",
+          "on_screen_text": "Send a free gift secretly"
+        }
+      ],
+      "key_elements": [
+        "Cadbury signature purple branding",
+        "Cadbury Secret Santa Postal Service booth",
+        "Friendly postal worker",
+        "Fairy lights and decorated Christmas tree",
+        "Promotional callout sign 'Send a free gift secretly'",
+        "Terms and conditions disclaimer text at bottom"
+      ]
+    }
+  },
+  "ad_23": {
+    "ad_id": "ad_23",
+    "campaign_id": "campaign_04",
+    "brand": "Cadbury",
+    "ad_source": "campaign",
+    "ad_copy": "What if you could send a free gift, in secret, to someone special? Look out for a poster near you…",
+    "cta": "Learn More",
+    "media_path": "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+    "status": "inspected_video",
+    "file_sig": "25c01814b1e3e6ee",
+    "duration_sec": 10.0,
+    "timestamps_inspected": [
+      "00:00",
+      "00:01",
+      "00:01",
+      "00:01",
+      "00:01",
+      "00:01",
+      "00:01",
+      "00:03",
+      "00:03",
+      "00:04"
+    ],
+    "analysis": {
+      "opening_hook": "The ad begins with a clean, purple background featuring falling snow and the Cadbury Secret Santa logo, immediately establishing a festive, mysterious tone.",
+      "cta_appearance": "00:00",
+      "timestamped_scenes": [
+        {
+          "timestamp": "00:00",
+          "visual_description": "A solid purple background with animated white snowflakes falling.",
+          "on_screen_text": "Cadbury Secret Santa, Search Cadbury Secret Santa, UK 18+, Ends 20/12/2025. Daily redemption cap applies. Scan QR code. Max 1 bar p/mobile number. Visit - www.cadbury.co.uk/terms-and-conditions for full T&Cs + privacy notice."
+        },
+        {
+          "timestamp": "00:01",
+          "visual_description": "The text appears on the purple background.",
+          "on_screen_text": "Send a free gift secretly to someone special. Cadbury Secret Santa, Search Cadbury Secret Santa"
+        },
+        {
+          "timestamp": "00:03",
+          "visual_description": "A cartoon-style Santa Claus face peeks in from the right side of the screen.",
+          "on_screen_text": "Send a free gift secretly to someone special. Cadbury Secret Santa, Search Cadbury Secret Santa"
+        },
+        {
+          "timestamp": "00:04",
+          "visual_description": "Santa Claus remains visible on the right side of the screen.",
+          "on_screen_text": "Send a free gift secretly to someone special. Cadbury Secret Santa, Search Cadbury Secret Santa"
+        }
+      ],
+      "key_elements": [
+        "Cadbury purple branding",
+        "Animated snowflakes",
+        "Santa Claus character",
+        "Secret Santa campaign logo",
+        "Call to action text",
+        "Legal disclaimer text"
+      ]
+    }
+  },
+  "ad_31": {
+    "ad_id": "ad_31",
+    "campaign_id": "campaign_06",
+    "brand": "AT&T",
+    "ad_source": "campaign",
+    "ad_copy": "Get a hold of this deal. Learn how to get AT&T unlimited starting at $25/mo per line for 4 lines when you bring your phone.",
+    "cta": "Shop Now",
+    "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+    "status": "inspected_image",
+    "file_sig": "415cec593417f5eb",
+    "analysis": {
+      "visual_summary": "A bright blue promotional advertisement for AT&T featuring four hands holding different colored smartphones (white, lime green, teal, and orange) against a solid blue background. The text highlights an unlimited plan offer.",
+      "ocr_text": [
+        "AT&T",
+        "Learn how to get",
+        "AT&T unlimited",
+        "starting at",
+        "$25 mo",
+        "per line",
+        "for 4 lines",
+        "AT&T may temporarily slow data speeds if the network is busy.",
+        "Taxes & fees extra. Terms & rest's apply."
+      ],
+      "offer_or_price_callouts": [
+        "AT&T unlimited starting at $25/mo per line for 4 lines"
+      ],
+      "cta_visibility": "not visible",
+      "key_elements": [
+        "AT&T logo",
+        "four hands",
+        "four smartphones",
+        "white smartphone",
+        "lime green smartphone",
+        "teal smartphone",
+        "orange smartphone",
+        "blue background"
+      ]
+    }
+  },
+  "ad_28": {
+    "ad_id": "ad_28",
+    "campaign_id": "campaign_06",
+    "brand": "AT&T",
+    "ad_source": "campaign",
+    "ad_copy": "Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.",
+    "cta": "Shop Now",
+    "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+    "status": "inspected_image",
+    "file_sig": "415cec593417f5eb",
+    "analysis": {
+      "visual_summary": "A promotional advertisement for AT&T featuring four hands holding different colored smartphones (yellow, white, teal, and orange) against a bright blue background. The text highlights an unlimited plan offer.",
+      "ocr_text": [
+        "AT&T",
+        "Learn how to get",
+        "AT&T unlimited",
+        "starting at",
+        "$25 mo",
+        "per line",
+        "for 4 lines",
+        "AT&T may temporarily slow data speeds if the network is busy.",
+        "Taxes & fees extra. Terms & rest's apply."
+      ],
+      "offer_or_price_callouts": [
+        "AT&T unlimited starting at $25 mo per line for 4 lines"
+      ],
+      "cta_visibility": "not visible",
+      "key_elements": [
+        "AT&T logo",
+        "four hands",
+        "yellow smartphone",
+        "white smartphone",
+        "teal smartphone",
+        "orange smartphone",
+        "blue background"
+      ]
+    }
+  },
+  "ad_64": {
+    "ad_id": "ad_64",
+    "campaign_id": "campaign_14",
+    "brand": "DraftKings",
+    "ad_source": "campaign",
+    "ad_copy": "New to the DraftKings fantasy app? Eligible adults can download it and see what the first session looks like.",
+    "cta": "Install Now",
+    "media_path": "media/draftkings/football-season-app-1321092556798997.jpg",
+    "status": "inspected_image",
+    "file_sig": "eb3f0ec2b26beafd",
+    "analysis": {
+      "visual_summary": "A promotional advertisement for DraftKings featuring a dark, football-field-themed background. On the left, bold text highlights a $50,000 win from a $3 lineup. On the right, a mobile app interface displays a winning fantasy football lineup with player names, salaries, and fantasy points. The bottom contains legal disclaimers and responsible gambling information.",
+      "ocr_text": [
+        "DRAFT KINGS",
+        "NFL",
+        "Official Daily Fantasy Partner of the NFL",
+        "THIS PLAYER WON",
+        "$50,000",
+        "WITH ONE $3 LINEUP",
+        "Could your lineup be next?",
+        "Play for BIG weekly prizes.",
+        "Winning lineup for NFL Play-Action contest",
+        "WINNING LINEUP!",
+        "NFL $700K Play-Action Contest",
+        "RANK 1",
+        "WINNING $50,000",
+        "PLAYER",
+        "FPTS",
+        "J. Winston",
+        "29.74",
+        "A. Jones Sr.",
+        "22.70",
+        "D. Swift",
+        "17.30",
+        "C. Watson",
+        "35.30",
+        "M. Nabers",
+        "32.10",
+        "M. Gaskin",
+        "23.30",
+        "FANTASY POINTS 243.64",
+        "GAMBLING PROBLEM? CALL 1-800-GAMBLER or",
+        "877-8-HOPENY/text HOPENY (467369) (NY). Help is available for",
+        "problem gambling. Call (888) 789-7777 or visit ccpg.org (CT).",
+        "18+ in most eligible states, but age varies by jurisdiction. Eligibility restrictions apply. Void",
+        "where prohibited. See terms at draftkings.com.",
+        "*Prize won in an NFL Classic contest on 10/11/26. As of 11/10/26, the average net winnings for",
+        "NFL Classic contests with a $3 entry fee over the last 30 days is $0.47. Past performance is not",
+        "an indicator of future results. See https://www.draftkings.com/average-results for details on",
+        "average results."
+      ],
+      "offer_or_price_callouts": [
+        "$50,000",
+        "$3"
+      ],
+      "cta_visibility": "Not present",
+      "key_elements": [
+        "DraftKings logo",
+        "NFL logo",
+        "Mobile app interface",
+        "Fantasy football lineup list",
+        "Football field background graphic",
+        "Winning Lineup badge"
+      ]
+    }
+  },
+  "ad_132": {
+    "ad_id": "ad_132",
+    "campaign_id": "campaign_28",
+    "brand": "LinkedIn",
+    "ad_source": "campaign",
+    "ad_copy": "3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads",
+    "cta": "Try the campaign exercise",
+    "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+    "status": "inspected_image",
+    "file_sig": "73ff6df849f6f006",
+    "analysis": {
+      "visual_summary": "A woman in a rust-colored top stands in an office setting, looking skeptically at a plume of smoke rising from a small glass flask on a wooden base surrounded by coffee beans. The scene conveys a sense of 'smelling' something suspicious or wasteful, aligning with the 'bullspend' messaging.",
+      "ocr_text": [
+        "Cut the",
+        "bull$pend.",
+        "Linked in"
+      ],
+      "offer_or_price_callouts": [],
+      "cta_visibility": "Not visible in the image",
+      "key_elements": [
+        "woman",
+        "smoke",
+        "glass flask",
+        "coffee beans",
+        "wooden base",
+        "white coffee mug",
+        "LinkedIn logo",
+        "office background"
+      ]
+    }
+  },
+  "ad_201": {
+    "ad_id": "ad_201",
+    "campaign_id": "campaign_25",
+    "brand": "JBL",
+    "ad_source": "campaign",
+    "ad_copy": "See how JBL Soundgear Clips sit on the ear during an everyday workout.",
+    "cta": "Shop now",
+    "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+    "status": "inspected_video",
+    "file_sig": "4ff74ef6b8acb3f0",
+    "duration_sec": 53.93,
+    "timestamps_inspected": [
+      "00:00",
+      "00:32",
+      "00:32",
+      "00:33",
+      "00:33",
+      "00:34",
+      "00:34",
+      "00:35",
+      "00:35",
+      "00:36"
+    ],
+    "analysis": {
+      "opening_hook": "A woman humorously shares her experience of accidentally joining a rigorous training camp after signing up for a 5K with her sister.",
+      "cta_appearance": "00:53",
+      "timestamped_scenes": [
+        {
+          "timestamp": "00:00",
+          "visual_description": "A woman in athletic wear is walking outside, talking to the camera while wearing JBL Soundgear Clips.",
+          "on_screen_text": "Signed up for a 5K with my runner sister... accidentally joined training camp"
+        },
+        {
+          "timestamp": "00:32",
+          "visual_description": "The woman and her sister are running together on a sidewalk, smiling and laughing.",
+          "on_screen_text": null
+        },
+        {
+          "timestamp": "00:32",
+          "visual_description": "A group of people are running across a street intersection, with a dog on a leash.",
+          "on_screen_text": null
+        },
+        {
+          "timestamp": "00:33",
+          "visual_description": "Close-up of the woman running, showing the JBL Soundgear Clip on her ear.",
+          "on_screen_text": null
+        },
+        {
+          "timestamp": "00:33",
+          "visual_description": "Side profile of the woman running, highlighting the secure fit of the ear clip.",
+          "on_screen_text": null
+        },
+        {
+          "timestamp": "00:34",
+          "visual_description": "The woman is running and gesturing with her hand, showing the ear clip clearly.",
+          "on_screen_text": null
+        },
+        {
+          "timestamp": "00:34",
+          "visual_description": "Close-up of the woman's face while running, focusing on the JBL ear clip.",
+          "on_screen_text": null
+        },
+        {
+          "timestamp": "00:35",
+          "visual_description": "The woman continues running, looking up at the sky, with the ear clip visible.",
+          "on_screen_text": null
+        },
+        {
+          "timestamp": "00:35",
+          "visual_description": "The woman running past a street sign, smiling.",
+          "on_screen_text": null
+        },
+        {
+          "timestamp": "00:36",
+          "visual_description": "The woman running, with the sun shining behind her, emphasizing the ear clip.",
+          "on_screen_text": null
+        }
+      ],
+      "key_elements": [
+        "JBL Soundgear Clips",
+        "Everyday workout setting",
+        "Secure ear fit",
+        "Relatable fitness content",
+        "Outdoor running"
+      ]
+    }
+  },
+  "ad_54": {
+    "ad_id": "ad_54",
+    "campaign_id": "campaign_12",
+    "brand": "Ramp",
+    "ad_source": "campaign",
+    "ad_copy": "Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.",
+    "cta": "Learn More",
+    "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+    "status": "inspected_image",
+    "file_sig": "9683326dc81c2d07",
+    "analysis": {
+      "visual_summary": "A marketing graphic for Ramp featuring a blurred green background with a white card overlay displaying AI spending metrics, including a total weekly spend of $884K and a breakdown for Claude Opus 4.6.",
+      "ocr_text": [
+        "ramp",
+        "AI costs.",
+        "Clearer ownership.",
+        "See spend by team, project or key where available.",
+        "$884K spent this week",
+        "AI",
+        "Opus 4.6",
+        "Highest spend",
+        "Claude Opus 4.6",
+        "$598,400",
+        "984M",
+        "Total tokens consumed"
+      ],
+      "offer_or_price_callouts": [
+        "$884K spent this week",
+        "$598,400",
+        "984M Total tokens consumed"
+      ],
+      "cta_visibility": "Not visible in the image",
+      "key_elements": [
+        "Ramp logo",
+        "Spending dashboard card",
+        "Progress bar",
+        "AI icon",
+        "Text labels for spending metrics"
+      ]
+    }
+  },
+  "ad_219": {
+    "ad_id": "ad_219",
+    "campaign_id": "campaign_20",
+    "brand": "Nike",
+    "ad_source": "campaign",
+    "ad_copy": "See available sizes for the Nike Air Monarch IV before ordering.",
+    "cta": "Shop Now",
+    "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+    "status": "inspected_image",
+    "file_sig": "ac231ee3f310c6af",
+    "analysis": {
+      "visual_summary": "A studio-lit product shot of a white Nike Air Monarch IV sneaker with navy blue accents, positioned against a plain white background.",
+      "ocr_text": [
+        "AIR",
+        "RCH"
+      ],
+      "offer_or_price_callouts": [],
+      "cta_visibility": "Not visible in the image",
+      "key_elements": [
+        "Nike Air Monarch IV sneaker",
+        "White leather upper",
+        "Navy blue Nike swoosh",
+        "Navy blue 'AIR' branding on the midsole",
+        "Navy blue outsole"
+      ]
+    }
+  },
+  "ad_55": {
+    "ad_id": "ad_55",
+    "campaign_id": "campaign_12",
+    "brand": "Ramp",
+    "ad_source": "campaign",
+    "ad_copy": "Give Finance a clearer view of connected AI spend across supported providers with Ramp Token Spend Management. Explore it in a demo.",
+    "cta": "Request a demo",
+    "media_path": "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+    "status": "inspected_image",
+    "file_sig": "521d398f7aaef699",
+    "analysis": {
+      "visual_summary": "A marketing advertisement for Ramp featuring a blurred, abstract green background with a floating UI dashboard overlay. The dashboard displays 'AI token spend' metrics, including total spend, price per million tokens, and output tokens, with a specific callout for 'Cursor' spend.",
+      "ocr_text": [
+        "ramp",
+        "AI spend changed.",
+        "Know why.",
+        "Trace changes by provider and model.",
+        "Cursor",
+        "$1,090",
+        "Insights",
+        "AI token spend",
+        "Overview",
+        "Briefing",
+        "API keys",
+        "People",
+        "2.46B",
+        "Output tokens",
+        "Total spend",
+        "$106K",
+        "Price per million tokens",
+        "$9.51"
+      ],
+      "offer_or_price_callouts": [
+        "$1,090",
+        "$106K",
+        "$9.51"
+      ],
+      "cta_visibility": "Not visible in the image",
+      "key_elements": [
+        "Ramp logo",
+        "AI token spend dashboard UI",
+        "Cursor provider card",
+        "Output tokens metric card",
+        "Total spend metric card",
+        "Price per million tokens metric card"
+      ]
+    }
+  },
+  "ad_208": {
+    "ad_id": "ad_208",
+    "campaign_id": "campaign_27",
+    "brand": "Hershey’s",
+    "ad_source": "campaign",
+    "ad_copy": "Check which featured HERSHEY’S Creme Bars are available at a participating retailer.",
+    "cta": "Shop Now",
+    "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+    "status": "inspected_video",
+    "file_sig": "68364734eaa96978",
+    "duration_sec": 15.02,
+    "timestamps_inspected": [
+      "00:00",
+      "00:00",
+      "00:01",
+      "00:01",
+      "00:02",
+      "00:02",
+      "00:02",
+      "00:03",
+      "00:03"
+    ],
+    "analysis": {
+      "opening_hook": "A stylish blonde woman on a subway train pulls a Hershey's Creme bar from her bag, immediately drawing attention to the product.",
+      "cta_appearance": "00:03",
+      "timestamped_scenes": [
+        {
+          "timestamp": "00:00",
+          "visual_description": "A blonde woman in a yellow top and glasses pulls a Hershey's Creme bar out of her black shoulder bag while standing on a subway train.",
+          "on_screen_text": null
+        },
+        {
+          "timestamp": "00:01",
+          "visual_description": "The woman holds the Hershey's Creme bar up to inspect it, smiling slightly.",
+          "on_screen_text": "HERSHEY'S"
+        },
+        {
+          "timestamp": "00:02",
+          "visual_description": "Close-up of the woman taking a bite of the Hershey's Creme bar.",
+          "on_screen_text": null
+        },
+        {
+          "timestamp": "00:03",
+          "visual_description": "The woman continues to enjoy the chocolate bar while standing on the subway.",
+          "on_screen_text": null
+        }
+      ],
+      "key_elements": [
+        "Hershey's Creme bar",
+        "Subway setting",
+        "Blonde woman with glasses",
+        "Yellow top",
+        "Product consumption"
+      ]
+    }
+  },
+  "ad_215": {
+    "ad_id": "ad_215",
+    "campaign_id": "campaign_08",
+    "brand": "Apple",
+    "ad_source": "campaign",
+    "ad_copy": "Check your current phone model and condition for an eligible trade-in estimate.",
+    "cta": "Check trade-in value",
+    "media_path": "media/apple/iphone-trade-in-1446205074020714.jpg",
+    "status": "inspected_image",
+    "file_sig": "263554a7f6ca0580",
+    "analysis": {
+      "visual_summary": "A high-quality product shot of a white iPhone, showing both the back (with a triple-camera array) and the front (with a screen displaying a white abstract wallpaper) against a plain white background.",
+      "ocr_text": [],
+      "offer_or_price_callouts": [],
+      "cta_visibility": "not visible",
+      "key_elements": [
+        "iPhone",
+        "Apple logo",
+        "triple-camera system",
+        "white smartphone"
+      ]
+    }
+  },
+  "ad_199": {
+    "ad_id": "ad_199",
+    "campaign_id": "campaign_24",
+    "brand": "Lovable",
+    "ad_source": "campaign",
+    "ad_copy": "Build the assigned starter workflow, check that it works, and verify the URL after you publish.",
+    "cta": null,
+    "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "status": "inspected_video",
+    "file_sig": "8fdb7adfffaa49ab",
+    "duration_sec": 15.0,
+    "timestamps_inspected": [
+      "00:00",
+      "00:01",
+      "00:01",
+      "00:02",
+      "00:03",
+      "00:03",
+      "00:04",
+      "00:04",
+      "00:05"
+    ],
+    "analysis": {
+      "opening_hook": "The video starts by highlighting the common frustration of managing work shifts through disorganized group chats, immediately posing the question: 'Still sorting shifts in the group chat?'",
+      "cta_appearance": "None",
+      "timestamped_scenes": [
+        {
+          "timestamp": "00:00",
+          "visual_description": "A chat interface showing a group conversation about shift changes.",
+          "on_screen_text": "Still sorting shifts in the group chat?"
+        },
+        {
+          "timestamp": "00:01",
+          "visual_description": "The chat interface fades out, replaced by a text input field.",
+          "on_screen_text": "Still sorting shifts in the group chat?"
+        },
+        {
+          "timestamp": "00:01",
+          "visual_description": "The letter 'C' appears in the input field.",
+          "on_screen_text": "Still sorting shifts in the group chat? Cr"
+        },
+        {
+          "timestamp": "00:02",
+          "visual_description": "The word 'Create' is typed into the input field.",
+          "on_screen_text": "Still sorting shifts in the group chat? Create"
+        },
+        {
+          "timestamp": "00:03",
+          "visual_description": "The phrase 'Create a shared shift sche' is typed.",
+          "on_screen_text": "Still sorting shifts in the group chat? Create a shared shift sche"
+        },
+        {
+          "timestamp": "00:03",
+          "visual_description": "The phrase 'Create a shared shift schedule with attenda' is typed.",
+          "on_screen_text": "Still sorting shifts in the group chat? Create a shared shift schedule with attenda"
+        },
+        {
+          "timestamp": "00:04",
+          "visual_description": "The phrase 'Create a shared shift schedule with attendance' is typed.",
+          "on_screen_text": "Still sorting shifts in the group chat? Create a shared shift schedule with attendance"
+        },
+        {
+          "timestamp": "00:04",
+          "visual_description": "The phrase 'Create a shared shift schedule with attendance and leave' is typed.",
+          "on_screen_text": "Still sorting shifts in the group chat? Create a shared shift schedule with attendance and leave"
+        },
+        {
+          "timestamp": "00:05",
+          "visual_description": "The full prompt is visible in the input field with a send button.",
+          "on_screen_text": "Still sorting shifts in the group chat? Create a shared shift schedule with attendance and leave"
+        }
+      ],
+      "key_elements": [
+        "Group chat frustration",
+        "AI prompt input field",
+        "Shift scheduling automation",
+        "Productivity tool demonstration"
+      ]
+    }
+  }
+}
